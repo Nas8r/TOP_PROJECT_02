@@ -1,0 +1,18 @@
+body {
+    font-family: Roboto, 'Times New Roman', sans-serif;
+}
+
+/* dark background color (hero and footer)
+#1f2937 */
+.first-section {
+    background-color: #1f2937;
+    color: #ffffff;
+}
+
+ul {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+}
