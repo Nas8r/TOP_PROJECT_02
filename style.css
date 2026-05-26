@@ -17,21 +17,20 @@ a {
 }
 
 button {
-    background-color: rgb(50, 50, 210);
+    background-color: #3882f6;
     color: #ffffff;
     padding: 6px;
-}
-
-/* 0, 1, 0 */
-.first-section,
-.second-section,
-.third-section {
-    padding: 0 100px 0 100px;
 }
 
 /* First Section */
 
 /* 0, 1, 0 */
+.first-paragraph,
+.second-section,
+.third-paragraph,
+.fourth-section {
+    padding: 50px 100px 50px 100px;
+}
 
 .first-section {
     background-color: #1f2937;
@@ -39,7 +38,6 @@ button {
     margin: 0;
     padding: 0;
 }
-
 
 .header {
     display: flex;
@@ -57,18 +55,17 @@ button {
 
 .first-paragraph {
     display: flex;
-    /* flex-flow: row nowrap; */
-    /* justify-content: space-around; */
+    justify-content: space-around;
 }
 
 .main-text {
     display: flex;
     flex: 1;
     flex-flow: row wrap;
-    height: fit-content;
-    width: fit-content;
-    /* justify-content: flex-start; */
-    /* align-items: center; */
+    height: 250px;
+    width: 300px;
+    justify-content: flex-start;
+    align-items: center;
 }
 
 .hero-main-text {
@@ -76,11 +73,6 @@ button {
     font-weight: 900;
     display: flex;
     flex-wrap: wrap;
-}
-
-.main-text-2 {
-    display: flex;
-    justify-content: flex-end;
 }
 
 .placeholder {
@@ -92,7 +84,9 @@ button {
     justify-content: center;
     align-items: center;
 }
+
 /* To align the text in the placeholder */
+
 .place {
     display: flex;
     justify-content: center;
@@ -106,23 +100,21 @@ button {
 
 .second-paragraph {
     display: flex;
-    /* justify-content: center; */
-    /* align-items: center; */
-    /* flex-flow: row wrap; */
+    justify-content: center;
+    flex-flow: column wrap;
 }
 
 .square {
     display: flex;
-    /* flex-direction: row; */
     border: 5px #3882f6 solid;
-    height: 150px;
-    width: 250px;
+    height: 50px;
+    width: 50px;
 }
 
 .hero-second-main-text {
     display: flex;
     align-items: flex-start;
-    /* flex: 2; */
+    justify-content: center;
 }
 
 .second {
@@ -142,6 +134,22 @@ div .square .text {
     flex-wrap: wrap;
 }
 
+.st {
+    height: 200px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row wrap;
+    flex: 1;
+}
+
+.none {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 /* Third Section */
 
 .third-paragraph {
@@ -149,14 +157,54 @@ div .square .text {
     display: flex;
     justify-content: center;
     align-items: center;
+    flex: 1;
 }
 
 /* Fourth Section */
 
 .fourth-paragraph {
-    background-color: #3882f6;
-    color: #ffffff;
+background-color: #ffffff;
+}
+
+.two {
+    border: 1px white solid;
+}
+
+.fff {
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-flow: column wrap;
+}
+
+.fourth-main-text {
+    display: flex;
+    flex-direction: row;
+    background-color: #3882f6;
+    color: #ffffff;
+    align-content: center;
+    justify-content: space-around;
+}
+
+.sign-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Footer Section */
+/* 0, 0, 1 */
+
+footer {
+    color: #ffffff;
+}
+
+/* 0, 1, 0 */
+.footer {
+    background-color: #1f2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    height: 50px; 
 }
