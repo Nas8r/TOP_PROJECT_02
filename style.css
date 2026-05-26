@@ -1,12 +1,10 @@
+
+/* General */
+
+/* 0, 0, 1 */
 body {
     font-family: Roboto, 'Times New Roman', sans-serif;
-}
-
-/* dark background color (hero and footer)
-#1f2937 */
-.first-section {
-    background-color: #1f2937;
-    color: #ffffff;
+    
 }
 
 ul {
@@ -15,4 +13,150 @@ ul {
 
 a {
     text-decoration: none;
+    color: #ffffff;
+}
+
+button {
+    background-color: rgb(50, 50, 210);
+    color: #ffffff;
+    padding: 6px;
+}
+
+/* 0, 1, 0 */
+.first-section,
+.second-section,
+.third-section {
+    padding: 0 100px 0 100px;
+}
+
+/* First Section */
+
+/* 0, 1, 0 */
+
+.first-section {
+    background-color: #1f2937;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 10px 0 10px ;
+}
+
+.links {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+}
+
+.first-paragraph {
+    display: flex;
+    /* flex-flow: row nowrap; */
+    /* justify-content: space-around; */
+}
+
+.main-text {
+    display: flex;
+    flex: 1;
+    flex-flow: row wrap;
+    height: fit-content;
+    width: fit-content;
+    /* justify-content: flex-start; */
+    /* align-items: center; */
+}
+
+.hero-main-text {
+    font-size: 48px;
+    font-weight: 900;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.main-text-2 {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.placeholder {
+    display: flex;
+    border: 1px solid gray;
+    height: 200px;
+    width: 400px;
+    background-color: gray;
+    justify-content: center;
+    align-items: center;
+}
+/* To align the text in the placeholder */
+.place {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+
+/* Second Section */
+
+/* 0, 1, 0 */
+
+.second-paragraph {
+    display: flex;
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* flex-flow: row wrap; */
+}
+
+.square {
+    display: flex;
+    /* flex-direction: row; */
+    border: 5px #3882f6 solid;
+    height: 150px;
+    width: 250px;
+}
+
+.hero-second-main-text {
+    display: flex;
+    align-items: flex-start;
+    /* flex: 2; */
+}
+
+.second {
+    font-size: 36px;
+    color: #182937;
+    font-weight: 900;
+}
+
+.text {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+div .square .text {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+/* Third Section */
+
+.third-paragraph {
+    background-color: #e5e7eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Fourth Section */
+
+.fourth-paragraph {
+    background-color: #3882f6;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
